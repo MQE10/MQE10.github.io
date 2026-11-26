@@ -376,7 +376,7 @@
     const card = h("button", { class: `card reveal ${p.star ? "card--star" : ""}`, "--hue": p.hue, "--d": `${(i % 3) * 70}ms`, "data-cat": p.cat.join("|"), "aria-haspopup": "dialog" }, `
       <div class="card__top">
         <span class="card__ico" aria-hidden="true">${p.ico}</span>
-        <span class="card__org">${esc(p.org)}<br>${esc(p.period)}</span>
+        <span class="card__org">${esc(p.period)}</span>
       </div>
       ${p.star ? `<span><span class="ribbon">${esc(p.star)}</span></span>` : ""}
       <h3>${esc(p.title)}</h3>
@@ -403,7 +403,7 @@
       <div class="modal__hero" style="--hue:${p.hue}">
         <span class="card__ico" style="--hue:${p.hue}" aria-hidden="true">${p.ico}</span>
         <h3 id="modal-title">${esc(p.title)}</h3>
-        <p class="mono muted" style="margin:0;font-size:13px">${esc(p.org)} · ${esc(p.period)} · ${esc(p.role || "")}</p>
+        <p class="mono muted" style="margin:0;font-size:13px">${esc(p.period)} · ${esc(p.role || "")}</p>
       </div>
       <div class="modal__body" style="--hue:${p.hue}">
         <p style="margin:0;font-size:17px">${esc(p.long || p.summary)}</p>
@@ -477,7 +477,7 @@
 ${esc(D.location)} · Ingeniero de Sistemas (UPDS)
 ${esc(D.tagline)}`,
     skills: () => D.stack.map((c) => `<span class="t-acc">${esc(c.cat.padEnd(18))}</span>${c.items.map((i) => esc(i.n)).join(", ")}`).join("\n"),
-    projects: () => D.projects.map((p, i) => `<span class="t-dim">[${String(i + 1).padStart(2, "0")}]</span> <span class="t-cy">${esc(p.title)}</span> <span class="t-dim">— ${esc(p.org)}</span>`).join("\n") + `\n\n<span class="t-dim">tip: escribe</span> open 1`,
+    projects: () => D.projects.map((p, i) => `<span class="t-dim">[${String(i + 1).padStart(2, "0")}]</span> <span class="t-cy">${esc(p.title)}</span> <span class="t-dim">— ${esc(p.period)}</span>`).join("\n") + `\n\n<span class="t-dim">tip: escribe</span> open 1`,
     open: (a) => {
       const p = D.projects[(+a[0] || 0) - 1];
       if (!p) return `<span class="t-warn">uso: open &lt;número&gt;  (1-${D.projects.length})</span>`;

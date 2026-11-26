@@ -177,7 +177,7 @@ window.DATA = {
   // cat: categorías de filtro. hue: color. star: etiqueta destacada (ocupa 2 columnas)
   projects: [
     {
-      title: "Pipeline de pedidos con IA", org: "Colher", period: "2025 – hoy", role: "Backend · IA · trabajo en equipo", ico: "🧠", hue: "#9b7bff",
+      title: "Pipeline de pedidos con IA", period: "2025 – hoy", role: "Backend · IA · trabajo en equipo", ico: "🧠", hue: "#9b7bff",
       cat: ["IA", "Integraciones"], star: "PROYECTO INSIGNIA",
       summary: "Órdenes de compra en PDF/Excel leídas por un LLM, cruzadas con el catálogo y registradas como pedidos en el ERP. v1 con Ollama, v2 con OpenAI.",
       long: "Los clientes mandan órdenes de compra en formatos distintos. El pipeline extrae NIT, razón social, número de orden y las líneas (códigos, barras, descripción, cantidad, precio) con un LLM, las cruza con el catálogo del cliente y registra el pedido en el ERP TR4. Las líneas sin match, sin precio o sin stock van a un backlog para revisión.",
@@ -191,7 +191,7 @@ window.DATA = {
       stack: ["C#", ".NET 8", "Ollama", "OpenAI", "iText7", "PdfPig", "SQL Server", "Angular"],
     },
     {
-      title: "Portal Colher", org: "Colher", period: "2025 – hoy", role: "Autor principal · full stack", ico: "🌐", hue: "#46d7ff",
+      title: "Portal administrativo", period: "2025 – hoy", role: "Autor principal · full stack", ico: "🌐", hue: "#46d7ff",
       cat: ["Web", "Backend", "Datos"], star: "162 ENDPOINTS",
       summary: "La plataforma central de la empresa: ventas, comisiones, finanzas, BI, marketing, stock y mapas de zonas. API .NET + SPA Angular 19 con 108 componentes.",
       long: "Back office de una empresa distribuidora. La API tiene 26 controladores y 162 endpoints; la SPA en Angular 19 tiene 108 componentes. Se versiona con SemVer y se despliega por tags con GitHub Actions a IIS.",
@@ -206,7 +206,7 @@ window.DATA = {
       stack: ["C#", ".NET 8", "EF Core", "Angular 19", "PrimeNG", "Tailwind", "Leaflet", "QuestPDF", "GitHub Actions"],
     },
     {
-      title: "MiddlewareTr4API · hub del ERP", org: "Colher", period: "2025 – hoy", role: "Autor (179 commits)", ico: "🔗", hue: "#b6f36a",
+      title: "MiddlewareTr4API · hub del ERP", period: "2025 – hoy", role: "Autor (179 commits)", ico: "🔗", hue: "#b6f36a",
       cat: ["Integraciones", "Backend", "Datos"],
       summary: "Capa de integración con el ERP TR4: 78 endpoints que sincronizan ventas, precios, cobranzas e inventario sobre un modelo de 734 tablas.",
       highlights: [
@@ -219,7 +219,7 @@ window.DATA = {
       stack: ["C#", ".NET 8", "EF Core", "ODBC", "Quartz", "ClosedXML", "Microsoft Graph"],
     },
     {
-      title: "Robots del SIAT", org: "Colher · Tiendas 3B", period: "2025 – 2026", role: "Automatización", ico: "🧾", hue: "#ff7ad9",
+      title: "Robots del SIAT", period: "2025 – 2026", role: "Automatización", ico: "🧾", hue: "#ff7ad9",
       cat: ["Automatización", "Integraciones"],
       summary: "Navegadores headless que entran al portal de impuestos de Bolivia para validar facturas, descargar registros de compras y ventas y bajar PDFs en lote.",
       highlights: [
@@ -231,7 +231,7 @@ window.DATA = {
       stack: ["C#", ".NET 8", "PuppeteerSharp", "NestJS", "Puppeteer", "Prisma", "Microsoft Graph"],
     },
     {
-      title: "ScrappingAPI · precios de la competencia", org: "Colher", period: "2026", role: "Autor (51 commits)", ico: "🕷️", hue: "#ffb547",
+      title: "ScrappingAPI · precios de la competencia", period: "2026", role: "Autor (51 commits)", ico: "🕷️", hue: "#ffb547",
       cat: ["Automatización", "Datos"],
       summary: "Scrapers con Playwright que leen catálogos de un supermercado, una farmacia y una plataforma B2B, detectan cambios de precio y los cruzan con el catálogo propio.",
       highlights: [
@@ -243,7 +243,7 @@ window.DATA = {
       stack: ["C#", ".NET 8", "Playwright", "EF Core", "EPPlus", "MemoryCache"],
     },
     {
-      title: "Business Intelligence Colher", org: "Colher", period: "2026", role: "Encargado de BI · autor (112 commits)", ico: "📊", hue: "#46d7ff",
+      title: "Plataforma de Business Intelligence", period: "2026", role: "Encargado de BI · autor (112 commits)", ico: "📊", hue: "#46d7ff",
       cat: ["Datos", "Backend"],
       summary: "Matrices de cobertura vendedor × cliente × SKU, margen contra metas y heatmaps de clientes, con datos filtrados según el usuario del token.",
       highlights: [
@@ -255,7 +255,7 @@ window.DATA = {
       stack: ["C#", ".NET 8", "EF Core", "MemoryCache", "JWT", "Chart.js"],
     },
     {
-      title: "colher-devkit · ingeniería asistida por IA", org: "Colher", period: "2026", role: "Autor (73 commits)", ico: "🛠️", hue: "#9b7bff",
+      title: "DevKit · ingeniería asistida por IA", period: "2026", role: "Autor (73 commits)", ico: "🛠️", hue: "#9b7bff",
       cat: ["IA", "DevOps"],
       summary: "Marketplace de plugins de Claude Code que comparten 13 repos: convenciones, commits por módulo con SemVer automático, releases por tag y un CI/CD estándar.",
       highlights: [
@@ -267,7 +267,7 @@ window.DATA = {
       stack: ["Claude Code", "Skills", "Hooks", "GitHub Actions", "SemVer"],
     },
     {
-      title: "Microservicios de plataforma", org: "Colher", period: "2025 – hoy", role: "Autor principal", ico: "🔐", hue: "#b6f36a",
+      title: "Microservicios de plataforma", period: "2025 – hoy", role: "Autor principal", ico: "🔐", hue: "#b6f36a",
       cat: ["Backend"],
       summary: "Security, Access, Gallery y Colmena: los servicios que comparten todas las apps de la empresa.",
       highlights: [
@@ -279,7 +279,7 @@ window.DATA = {
       stack: ["C#", ".NET 8", "JWT", "AES", "EF Core", "GitHub Actions"],
     },
     {
-      title: "Middleware Tiendas 3B · SAP", org: "Tiendas 3B", period: "2024 – 2026", role: "Autor (130 commits)", ico: "🏬", hue: "#ff7ad9",
+      title: "Middleware retail · SAP", period: "2024 – 2026", role: "Autor (130 commits)", ico: "🏬", hue: "#ff7ad9",
       cat: ["Integraciones", "Backend"],
       summary: "Hub de integración de una cadena retail: datos maestros desde SAP HANA, facturación electrónica, certificados de regalo en el POS y migraciones.",
       highlights: [
@@ -287,12 +287,12 @@ window.DATA = {
         "59 endpoints en 15 controladores",
         "Certificados de regalo en el POS vía SSH/SFTP",
         "Cola de tareas en segundo plano propia y correos programados",
-        "Participación en APIPortal3b (210 commits): importador a SAP Business One Service Layer",
+        "Participación en el portal de integración (210 commits): importador a SAP Business One Service Layer",
       ],
       stack: ["C#", ".NET 8", "SAP HANA", "SAP B1", "ODBC", "Quartz", "SSH.NET", "EPPlus"],
     },
     {
-      title: "Stockly · inventario y POS", org: "Proyecto propio", period: "2026", role: "Full stack", ico: "📦", hue: "#46d7ff",
+      title: "Stockly · inventario y POS", period: "2026", role: "Full stack", ico: "📦", hue: "#46d7ff",
       cat: ["Web", "Backend"],
       summary: "Producto propio de inventario y punto de venta: API .NET con 35 endpoints y SPA en Angular 21 zoneless con signals.",
       highlights: [
@@ -304,7 +304,7 @@ window.DATA = {
       stack: ["C#", ".NET", "Angular 21", "Signals", "PrimeNG", "Tailwind 4", "Vitest"],
     },
     {
-      title: "Precios y auditoría en tiempo real", org: "Makro Parque", period: "2024", role: "Programador", ico: "⚡", hue: "#ffb547",
+      title: "Precios y auditoría en tiempo real", period: "2024", role: "Programador", ico: "⚡", hue: "#ffb547",
       cat: ["Backend", "Integraciones"],
       summary: "Cambio de precios con aprobación y distribución en vivo al ERP y al POS con SignalR, más auditoría de bodega y picking.",
       highlights: [
@@ -316,7 +316,7 @@ window.DATA = {
       stack: ["C#", ".NET 7", "SignalR", "EF Core", "Serilog", "Seq", "SQL Server"],
     },
     {
-      title: "ERP Te Lo Compro", org: "Makro Parque", period: "2024", role: "Frontend (133 commits)", ico: "🧮", hue: "#9b7bff",
+      title: "ERP administrativo y POS", period: "2024", role: "Frontend (133 commits)", ico: "🧮", hue: "#9b7bff",
       cat: ["Web"],
       summary: "Frontend del ERP administrativo: POS, facturación, compras y gastos, transferencias, proveedores, clientes y reportes.",
       highlights: [
@@ -327,17 +327,17 @@ window.DATA = {
       stack: ["Angular 18", "PrimeNG", "TypeScript", "Firebase", "jsPDF"],
     },
     {
-      title: "Login con reconocimiento facial", org: "Universidad", period: "2022", role: "Proyecto IA", ico: "👁️", hue: "#46d7ff",
+      title: "Login con reconocimiento facial", period: "2022", role: "Proyecto IA", ico: "👁️", hue: "#46d7ff",
       cat: ["IA"],
       summary: "App de escritorio que inicia sesión reconociendo el rostro del usuario.",
       highlights: ["Detección de rostros con MTCNN (TensorFlow) y OpenCV", "Interfaz en Tkinter y usuarios en MySQL"],
       stack: ["Python", "OpenCV", "TensorFlow", "MySQL"],
     },
     {
-      title: "Portales académicos UPDS", org: "Univ. Domingo Savio", period: "2022 – 2023", role: "Desarrollador nacional", ico: "🎓", hue: "#ff7ad9",
+      title: "Portales académicos", period: "2022 – 2023", role: "Desarrollador nacional", ico: "🎓", hue: "#ff7ad9",
       cat: ["Web", "Backend"],
       summary: "Portal de seguridad, portal académico, noticias, extensión universitaria, concurso de fotografía y archivos.",
-      highlights: ["Portal de seguridad para UPDS, ITDS y CBDS", "Portal académico para estudiantes", "APIs .NET de correo, archivos y noticias", "Gestión del equipo de desarrollo"],
+      highlights: ["Portal de seguridad compartido por tres instituciones", "Portal académico para estudiantes", "APIs .NET de correo, archivos y noticias", "Gestión del equipo de desarrollo"],
       stack: ["C#", ".NET", "Angular", "PrimeNG", "SQL Server"],
     },
   ],
