@@ -429,6 +429,7 @@
       <ul>${j.bullets.map((b) => `<li>${esc(b)}</li>`).join("")}</ul>
       <div class="job__tags">${j.tags.map((t) => `<span class="chip">${esc(t)}</span>`).join("")}</div>`));
   });
+  if (D.brands) $("#brands").innerHTML = D.brands.map((b) => `<li class="brand-tile" style="background:${b.bg}" title="${esc(b.name)}"><img src="${b.logo}" alt="${esc(b.name)}" loading="lazy"></li>`).join("");
   $("#education").innerHTML = D.education.map((e, i) => `<div class="edu__item reveal" style="--d:${i * 80}ms"><span class="mono" style="font-size:12px">${esc(e.period)}</span><b>${esc(e.title)}</b><span>${esc(e.place)}</span></div>`).join("");
 
   /* ---------- CONTACTO ---------- */

@@ -392,3 +392,13 @@ body.has-pointer .cursor-glow { opacity: 1; }
   .reveal { opacity: 1; transform: none; }
   .hero__title .char { transform: none; }
 }
+
+/* Franja de logos */
+.brands { margin: 56px 0 8px; }
+.brands__title { color: var(--muted); font-size: 13px; margin: 0 0 16px; }
+.brands__list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 14px; }
+.brand-tile { height: 92px; border-radius: var(--radius); border: 1px solid var(--line); display: flex; align-items: center; justify-content: center; padding: 14px 18px; overflow: hidden; transition: transform .3s, box-shadow .3s; }
+.brand-tile:hover { transform: translateY(-4px); box-shadow: 0 12px 28px rgba(0,0,0,.22); }
+.brand-tile img { max-width: 100%; max-height: 62px; width: auto; height: auto; object-fit: contain; display: block; }
+@media (max-width: 520px) { .brands__list { grid-template-columns: repeat(2, 1fr); } .brand-tile { height: 76px; } .brand-tile img { max-height: 48px; } }
+@media (prefers-reduced-motion: reduce) { .brand-tile, .brand-tile:hover { transition: none; transform: none; } }

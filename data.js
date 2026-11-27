@@ -470,6 +470,16 @@ window.DATA = {
     },
   ],
 
+  // Franja de logos debajo de la línea de tiempo
+  brands: [
+    { name: "Colher", logo: "logos/colher.png", bg: "#17162b" },
+    { name: "Contectia", logo: "logos/contectia.png", bg: "#ffffff" },
+    { name: "Tiendas 3B", logo: "logos/tiendas3b.png", bg: "#ffffff" },
+    { name: "Te Lo Compro", logo: "logos/telocompro.png", bg: "#ffffff" },
+    { name: "Makro", logo: "logos/makro.png", bg: "#1b1b1f" },
+    { name: "Universidad Privada Domingo Savio", logo: "logos/upds.png", bg: "#ffffff" },
+  ],
+
   education: [
     { period: "2018 — 2024", title: "Ingeniería de Sistemas", place: "Universidad Privada Domingo Savio" },
     { period: "2016", title: "Mantenimiento y reparación de PC", place: "Instituto Técnico Domingo Savio" },
