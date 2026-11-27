@@ -292,6 +292,20 @@ window.DATA = {
       stack: ["C#", ".NET 8", "SAP HANA", "SAP B1", "ODBC", "Quartz", "SSH.NET", "EPPlus"],
     },
     {
+      title: "Plataforma B2B · catálogo PIM farmacéutico", period: "2026", role: "Colaborador · modelo de datos y PIM", ico: "💊", hue: "#b6f36a",
+      cat: ["Web", "Backend", "Datos"],
+      summary: "Plataforma B2B entre una cadena farmacéutica y sus proveedores. Aporté el modelo de datos del negocio y el módulo web del catálogo maestro (PIM).",
+      long: "Proyecto en equipo sobre .NET 10, PostgreSQL 18 y Angular, con Clean Architecture y CQRS. Mis aportes: los esquemas de la base (organizaciones, catálogo, precios, ventas, facturación, logística, comunicaciones y auditoría), los datos semilla de desarrollo, el reseteo de contraseña por un administrador, la colección de Postman y las páginas del catálogo PIM.",
+      highlights: [
+        "10 esquemas SQL versionados con DbUp: catálogo, precios, ventas, facturación, logística y auditoría",
+        "Catálogo PIM en Angular: artículos, proveedores, sucursales, clasificaciones, temporalidad y tablas de demanda",
+        "Cargas masivas por CSV en dos pasos (validar y aplicar) con detalle de errores",
+        "Reseteo de contraseña por administrador, con tests unitarios y de integración",
+        "Colección de Postman con más de 2.500 líneas para toda la API",
+      ],
+      stack: [".NET 10", "PostgreSQL", "DbUp", "Wolverine", "Angular", "PrimeNG", "Postman", "Testcontainers"],
+    },
+    {
       title: "Stockly · inventario y POS", period: "2026", role: "Full stack", ico: "📦", hue: "#46d7ff",
       cat: ["Web", "Backend"],
       summary: "Producto propio de inventario y punto de venta: API .NET con 35 endpoints y SPA en Angular 21 zoneless con signals.",
@@ -318,11 +332,13 @@ window.DATA = {
     {
       title: "ERP administrativo y POS", period: "2024", role: "Frontend (133 commits)", ico: "🧮", hue: "#9b7bff",
       cat: ["Web"],
-      summary: "Frontend del ERP administrativo: POS, facturación, compras y gastos, transferencias, proveedores, clientes y reportes.",
+      summary: "Frontend del ERP administrativo: punto de venta, facturación e impresión, cierre de caja, compras, insumos, cuentas, clientes y reportes.",
       highlights: [
-        "Módulos de administración y ventas (más de 800 archivos)",
-        "POS y facturación",
-        "Calendario, editor de texto enriquecido y PDFs",
+        "Punto de venta completo: búsqueda de productos, calculadora, pedidos, cobro e impresión de la venta",
+        "Cierre de caja con validación del cajero y movimientos de cuentas",
+        "Compras, insumos y pagos con comprobantes en imagen",
+        "Configuración de tipos de cuenta, bancos y monedas",
+        "Rutas y menús separados para superadmin, admin y ventas",
       ],
       stack: ["Angular 18", "PrimeNG", "TypeScript", "Firebase", "jsPDF"],
     },
