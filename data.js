@@ -440,7 +440,7 @@ window.DATA = {
       tags: ["C#", ".NET 8", "Angular 19", "Ollama", "OpenAI", "TR4", "SIAT", "Playwright", "GitHub Actions"],
     },
     {
-      org: "Tiendas 3B", logo: "logos/tiendas3b.png", logoBg: "#ffffff", role: "Analista de desarrollo de software", period: "2024 — 2026", color: "#46d7ff",
+      org: "Tiendas 3B", logo: "logos/tiendas3b-icon.png", logoBg: "#ffffff", role: "Analista de desarrollo de software", period: "2024 — 2026", color: "#46d7ff",
       bullets: [
         "Middleware de integración con SAP HANA (ODBC) y facturación electrónica.",
         "Back office del portal 3B junto al equipo: importador a SAP Business One Service Layer.",
@@ -474,7 +474,7 @@ window.DATA = {
   brands: [
     { name: "Colher", logo: "logos/colher.png", bg: "#17162b" },
     { name: "Contectia", logo: "logos/contectia.png", bg: "#ffffff" },
-    { name: "Tiendas 3B", logo: "logos/tiendas3b.png", bg: "#ffffff" },
+    { name: "Tiendas 3B Bolivia", logo: "logos/tiendas3b.png", bg: "#1b1b1f" },
     { name: "Te Lo Compro", logo: "logos/telocompro.png", bg: "#ffffff" },
     { name: "Makro", logo: "logos/makro.png", bg: "#1b1b1f" },
     { name: "Universidad Privada Domingo Savio", logo: "logos/upds.png", bg: "#ffffff" },
