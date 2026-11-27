@@ -309,6 +309,10 @@ body.has-pointer .cursor-glow { opacity: 1; }
 .job.is-in::before { border-color: var(--c, var(--accent)); background: var(--c, var(--accent)); box-shadow: 0 0 0 5px color-mix(in srgb, var(--c, var(--accent)) 20%, transparent); }
 .job__head { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 16px; align-items: baseline; }
 .job__role { margin: 0; font-size: 21px; letter-spacing: -.01em; }
+.job__head { align-items: center; }
+.job__logo { flex: none; width: 52px; height: 52px; border-radius: 14px; display: grid; place-items: center; padding: 6px; border: 1px solid var(--line); box-shadow: 0 6px 18px rgba(0,0,0,.18); }
+.job__logo img { max-width: 100%; max-height: 100%; object-fit: contain; display: block; }
+.job__head .job__role { flex: 1 1 260px; }
 .job__org { color: var(--c, var(--accent)); font-weight: 600; }
 .job__date { font-family: var(--mono); font-size: 13px; color: var(--muted); }
 .job__now { font-family: var(--mono); font-size: 10.5px; padding: 2px 8px; border-radius: 999px; background: color-mix(in srgb, var(--accent-3) 18%, transparent); color: var(--accent-3); margin-left: 8px; vertical-align: 2px; }

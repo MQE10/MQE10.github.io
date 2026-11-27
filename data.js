@@ -306,6 +306,34 @@ window.DATA = {
       stack: [".NET 10", "PostgreSQL", "DbUp", "Wolverine", "Angular", "PrimeNG", "Postman", "Testcontainers"],
     },
     {
+      title: "Pedidos por WhatsApp · bot con n8n", period: "2026", role: "Trabajo en equipo · back, front y BD", ico: "💬", hue: "#46d7ff",
+      cat: ["Automatización", "Integraciones", "Backend", "Web"],
+      summary: "Sistema de pedidos, clientes y catálogo para una distribuidora, con un bot de WhatsApp en n8n que toma pedidos y los registra directamente en la API.",
+      long: "API en NestJS 12 sobre Fastify con Drizzle ORM y CQRS, y un panel web en Angular 21. Los clientes escriben por WhatsApp, el flujo de n8n arma el pedido conversando con ellos y lo registra con un token de API; el panel gestiona el resto del ciclo.",
+      highlights: [
+        "Módulos: pedidos, documentos de pedido, clientes, catálogo, listas de precios, proveedores, unidades, compras y reportes",
+        "Bot de WhatsApp en n8n: sesión de conversación, borrador del pedido y envío a la API",
+        "Tokens de API con header x-api-key para integraciones y JWT + Argon2 para usuarios",
+        "Arquitectura por capas (dominio, aplicación, infraestructura, presentación) con comandos y queries",
+        "Swagger, tests con Vitest y despliegue en Docker",
+      ],
+      stack: ["NestJS", "Fastify", "Drizzle", "PostgreSQL", "CQRS", "n8n", "WhatsApp Cloud API", "Angular 21", "Docker"],
+    },
+    {
+      title: "Control de asistencia biométrico", period: "2026", role: "Trabajo en equipo", ico: "🫆", hue: "#ff7ad9",
+      cat: ["Backend", "Web", "Integraciones"],
+      summary: "Marcación de asistencia con lector de huellas: app de escritorio que compara la huella, API que valida cada marcación y panel web con equipos y marcaciones en vivo.",
+      long: "Tres piezas: una app WinForms (.NET Framework 4.8) que usa el SDK oficial del lector para enrolar y comparar huellas; una API NestJS en un VPS Linux que valida sucursal, dispositivo, empleado y plantilla antes de registrar; y un panel Angular. Las plantillas viajan cifradas y solo viven en la RAM de los equipos autorizados.",
+      highlights: [
+        "Comparación en cada equipo con plantillas ANSI 378 y galería por sucursal solo en memoria",
+        "El servidor decide qué marcación es válida (reglas configurables de 60 s y 16 h)",
+        "Socket.IO para ver equipos en línea y marcaciones en tiempo real",
+        "Marcación manual solo para administradores y consentimiento biométrico registrado",
+        "Tests de concurrencia, transacciones, dispositivos y arquitectura",
+      ],
+      stack: ["NestJS", "Drizzle", "PostgreSQL", "Socket.IO", "C#", "WinForms", "Angular", "Docker"],
+    },
+    {
       title: "Stockly · inventario y POS", period: "2026", role: "Full stack", ico: "📦", hue: "#46d7ff",
       cat: ["Web", "Backend"],
       summary: "Producto propio de inventario y punto de venta: API .NET con 35 endpoints y SPA en Angular 21 zoneless con signals.",
@@ -330,17 +358,21 @@ window.DATA = {
       stack: ["C#", ".NET 7", "SignalR", "EF Core", "Serilog", "Seq", "SQL Server"],
     },
     {
-      title: "ERP administrativo y POS", period: "2024", role: "Frontend (133 commits)", ico: "🧮", hue: "#9b7bff",
-      cat: ["Web"],
-      summary: "Frontend del ERP administrativo: punto de venta, facturación e impresión, cierre de caja, compras, insumos, cuentas, clientes y reportes.",
+      title: "ERP comercial y punto de venta", period: "Jul – Dic 2024", role: "Frontend · autor principal (133 commits)", ico: "🧮", hue: "#9b7bff",
+      cat: ["Web"], star: "POS + ERP",
+      summary: "ERP completo para una cadena de compra y venta: punto de venta con impresión, cierre de caja, compras, inventario de insumos, cuentas, clientes, proveedores y reportes.",
+      long: "SPA en Angular 18 que hice casi por completo en seis meses: tres áreas con permisos propios (superadmin, administración y ventas) y más de 25 pantallas. El cajero inicia sesión en su punto de venta, vende, imprime y al final del turno cierra caja; administración controla compras, insumos, cuentas y reportes.",
       highlights: [
-        "Punto de venta completo: búsqueda de productos, calculadora, pedidos, cobro e impresión de la venta",
-        "Cierre de caja con validación del cajero y movimientos de cuentas",
-        "Compras, insumos y pagos con comprobantes en imagen",
-        "Configuración de tipos de cuenta, bancos y monedas",
-        "Rutas y menús separados para superadmin, admin y ventas",
+        "POS: búsqueda de artículos, carrito, calculadora, cobro, factura e impresión del ticket",
+        "Pedidos pendientes y ventas completadas, con filtros por rango de fechas",
+        "Cierre de caja por cajero con confirmación y resumen de ventas del turno",
+        "Cajas y cuentas: movimientos, saldos disponibles y detalle paginado",
+        "Compras con ítems, pagos parciales y comprobantes en imagen (drag & drop)",
+        "Inventario de productos e insumos, con traspasos y su historial",
+        "Configuración de bancos, monedas y tipos de cuenta; usuarios y puntos de venta",
+        "Reportes de compras y ventas",
       ],
-      stack: ["Angular 18", "PrimeNG", "TypeScript", "Firebase", "jsPDF"],
+      stack: ["Angular 18", "PrimeNG", "TypeScript", "SCSS", "Firebase", "jsPDF"],
     },
     {
       title: "Login con reconocimiento facial", period: "2022", role: "Proyecto IA", ico: "👁️", hue: "#46d7ff",
@@ -390,7 +422,7 @@ window.DATA = {
 
   experience: [
     {
-      org: "Colher", role: "Encargado de Sistemas & Business Intelligence", period: "Sep 2025 — hoy", now: true, color: "#9b7bff",
+      org: "Colher", logo: "logos/colher-icon.png", logoBg: "#ffffff", role: "Encargado de Sistemas & Business Intelligence", period: "Sep 2025 — hoy", now: true, color: "#9b7bff",
       phases: [
         { when: "Sep 2025", what: "proyectos como equipo externo" },
         { when: "Abr 2026", what: "Encargado de Sistemas & BI" },
@@ -408,7 +440,7 @@ window.DATA = {
       tags: ["C#", ".NET 8", "Angular 19", "Ollama", "OpenAI", "TR4", "SIAT", "Playwright", "GitHub Actions"],
     },
     {
-      org: "Tiendas 3B", role: "Analista de desarrollo de software", period: "2024 — 2026", color: "#46d7ff",
+      org: "Tiendas 3B", logo: "logos/tiendas3b.png", logoBg: "#ffffff", role: "Analista de desarrollo de software", period: "2024 — 2026", color: "#46d7ff",
       bullets: [
         "Middleware de integración con SAP HANA (ODBC) y facturación electrónica.",
         "Back office del portal 3B junto al equipo: importador a SAP Business One Service Layer.",
@@ -419,7 +451,7 @@ window.DATA = {
       tags: ["C#", ".NET 8", "NestJS", "SAP HANA", "SAP B1", "SignalR", "SQL Server"],
     },
     {
-      org: "Makro Parque", role: "Programador", period: "2023 — 2024", color: "#b6f36a",
+      org: "Makro Parque", logo: "logos/makro.png", logoBg: "#1b1b1f", role: "Programador", period: "2023 — 2024", color: "#b6f36a",
       bullets: [
         "Frontend del ERP de Te Lo Compro.",
         "APIs .NET de precios (SignalR en tiempo real), auditoría de productos, seguridad y tarjetas de descuento.",
@@ -429,7 +461,7 @@ window.DATA = {
       tags: ["C#", ".NET 7", "Angular", "SignalR", "SQL Server", "Jenkins"],
     },
     {
-      org: "Universidad Privada Domingo Savio", role: "Desarrollador Nacional de Aplicaciones", period: "2022 — 2023", color: "#ff7ad9",
+      org: "Universidad Privada Domingo Savio", logo: "logos/upds-alt.png", logoBg: "#ffffff", role: "Desarrollador Nacional de Aplicaciones", period: "2022 — 2023", color: "#ff7ad9",
       bullets: [
         "Desarrollo de APIs con .NET y aplicaciones web a nivel nacional.",
         "Gestión del equipo de desarrollo.",

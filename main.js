@@ -421,6 +421,7 @@
   D.experience.forEach((j, i) => {
     tl.appendChild(h("article", { class: "job reveal", "--c": j.color, "--d": "0ms" }, `
       <div class="job__head">
+        ${j.logo ? `<span class="job__logo" style="background:${j.logoBg || "#fff"}"><img src="${j.logo}" alt="Logo de ${esc(j.org)}" loading="lazy" width="44" height="44"></span>` : ""}
         <h3 class="job__role">${esc(j.role)} · <span class="job__org">${esc(j.org)}</span>${j.now ? '<span class="job__now">ACTUAL</span>' : ""}</h3>
         <span class="job__date">${esc(j.period)}</span>
       </div>
