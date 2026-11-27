@@ -451,7 +451,7 @@ window.DATA = {
       tags: ["C#", ".NET 8", "NestJS", "SAP HANA", "SAP B1", "SignalR", "SQL Server"],
     },
     {
-      org: "Makro Parque", logo: "logos/makro.png", logoBg: "#1b1b1f", role: "Programador", period: "2023 — 2024", color: "#b6f36a",
+      org: "Makro Parque", logo: "logos/makro-icon.png", logoBg: "#d8272f", role: "Programador", period: "2023 — 2024", color: "#b6f36a",
       bullets: [
         "Frontend del ERP de Te Lo Compro.",
         "APIs .NET de precios (SignalR en tiempo real), auditoría de productos, seguridad y tarjetas de descuento.",
@@ -476,7 +476,7 @@ window.DATA = {
     { name: "Contectia", logo: "logos/contectia.png", bg: "#ffffff" },
     { name: "Tiendas 3B Bolivia", logo: "logos/tiendas3b.png", bg: "#1b1b1f" },
     { name: "Te Lo Compro", logo: "logos/telocompro.png", bg: "#ffffff" },
-    { name: "Makro", logo: "logos/makro.png", bg: "#1b1b1f" },
+    { name: "Makro Parque", logo: "logos/makro.png", bg: "#d8272f" },
     { name: "Universidad Privada Domingo Savio", logo: "logos/upds.png", bg: "#ffffff" },
   ],
 
